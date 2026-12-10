@@ -1,0 +1,22 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/pseudechis-porphyriacus> a eco:HerpetofaunaSpecimen ;
+    dct:title "Red-bellied black snake" ;
+    dwc:scientificName "Pseudechis porphyriacus" ;
+    dwc:vernacularName "Red-bellied black snake" ;
+    dwc:order "Squamata" ;
+    dwc:family "Elapidae" ;
+    eco:bodyPlan "snake" ;
+    eco:bodyLengthM "1.5"^^xsd:decimal ;
+    eco:adultMassKg "0.7"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:buoyancySpecificGravity "1.02"^^xsd:decimal ;
+    eco:safeDistanceM "30.0"^^xsd:decimal ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/pseudechis-porphyriacus#socket_ground_contact> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/pseudechis-porphyriacus#socket_gaze> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/pseudechis-porphyriacus#socket_jaw_or_gill> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/pseudechis-porphyriacus#socket_inspect> .
