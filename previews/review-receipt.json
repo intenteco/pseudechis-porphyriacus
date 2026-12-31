@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 217216,
-    "path": "\\\\?\\C:\\github\\eco-intent\\pseudechis-porphyriacus\\dist\\pseudechis-porphyriacus.10d",
+    "path": "\\/?/<workspace>/eco-intent/pseudechis-porphyriacus/dist/pseudechis-porphyriacus.10d",
     "sha256": "34f671f1c0d742766fa7c0fb6bb73f03ecf993a87fa3f5a3fa4e186213a61201"
   },
   "textures": {
